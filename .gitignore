@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Training outputs
+checkpoints/
+lightning_logs/
+wandb/
+runs/
+outputs/
+logs/
+*.ckpt
+events.out.tfevents.*
+
+# Local documentation assets
+assets/
+
+# Data
+data/
+datasets_raw/
+forecasting_*_v1.1/
+train/
+val/
+test_obs/
+forecasting_sample/
+processed/
+
+# Local third-party copies
+argoverse-api/
+old_models/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
